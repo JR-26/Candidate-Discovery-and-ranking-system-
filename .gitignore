@@ -1,0 +1,25 @@
+# Large local artifacts and model weights
+cache/
+models/
+candidates.jsonl
+*.safetensors
+*.npy
+*.index
+*.bin
+*.pt
+*.pth
+*.onnx
+*.h5
+*.jsonl
+*.zip
+*.tar
+*.gz
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local environment
+.venv/
+venv/
+.env

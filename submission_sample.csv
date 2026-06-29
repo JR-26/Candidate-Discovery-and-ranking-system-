@@ -1,0 +1,101 @@
+candidate_id,rank,score,reasoning
+CAND_0000031,1,0.661243,"Recommendation Systems Engineer at swiggy with 6.0 years; matches faiss, pinecone, embeddings. product/startup context; aligned current title; recruiter response 0.91."
+CAND_0000165,2,0.657336,"AI Specialist at mad street den with 6.8 years; matches information retrieval, semantic search, vector search. product/startup context; ranking evaluation exposure; recruiter response 0.30."
+CAND_0000969,3,0.635541,"AI Specialist at vedantu with 5.5 years; matches pinecone, semantic search, elasticsearch. product/startup context; ranking evaluation exposure; recruiter response 0.80."
+CAND_0000859,4,0.630164,"Senior Software Engineer at vedantu with 5.9 years; matches pinecone, semantic search. product/startup context; aligned current title; recruiter response 0.77."
+CAND_0000273,5,0.629288,"ML Engineer at byju s with 5.8 years; matches fine-tuning llms, qdrant. product/startup context; production ML/search experience; recruiter response 0.47."
+CAND_0000200,6,0.624220,"ML Engineer at aganitha with 4.3 years; matches vector search, faiss, rag. product/startup context; production ML/search experience; recruiter response 0.60."
+CAND_0000063,7,0.623196,Java Developer at mphasis with 5.4 years; matches adjacent AI/search signals. product/startup context; recruiter response 0.77.
+CAND_0000599,8,0.617456,QA Engineer at swiggy with 7.8 years; matches adjacent AI/search signals. product/startup context; recruiter response 0.73.
+CAND_0000110,9,0.611747,Software Engineer at swiggy with 9.8 years; matches semantic search. product/startup context; aligned current title; recruiter response 0.67.
+CAND_0000422,10,0.599798,"AI Research Engineer at haptik with 6.3 years; matches milvus, opensearch. product/startup context; production ML/search experience; recruiter response 0.79. Main concern: low engagement or inactivity on platform."
+CAND_0000878,11,0.596109,"Backend Engineer at dream11 with 6.9 years; matches llms, elasticsearch. product/startup context; aligned current title; recruiter response 0.56."
+CAND_0000023,12,0.592236,Software Engineer at acme corp with 3.7 years; matches adjacent AI/search signals. product/startup context; production ML/search experience; recruiter response 0.57.
+CAND_0000813,13,0.588643,Cloud Engineer at initech with 1.4 years; matches llms. product/startup context; production ML/search experience; recruiter response 0.68.
+CAND_0000705,14,0.585616,"AI Research Engineer at zomato with 3.6 years; matches lora, elasticsearch, rag. product/startup context; ranking evaluation exposure; recruiter response 0.34."
+CAND_0000955,15,0.584528,Mobile Developer at hcl with 1.5 years; matches adjacent AI/search signals. production ML/search experience; recruiter response 0.62. Main concern: mostly services-company background.
+CAND_0000025,16,0.573942,Frontend Engineer at tech mahindra with 7.3 years; matches adjacent AI/search signals. product/startup context; production ML/search experience; recruiter response 0.74.
+CAND_0000855,17,0.573932,QA Engineer at accenture with 6.1 years; matches adjacent AI/search signals. product/startup context; production ML/search experience; recruiter response 0.72.
+CAND_0000062,18,0.573662,DevOps Engineer at tech mahindra with 4.3 years; matches adjacent AI/search signals. product/startup context; recruiter response 0.69. Main concern: mostly services-company background.
+CAND_0000849,19,0.573067,Cloud Engineer at hooli with 2.7 years; matches adjacent AI/search signals. profile shows relevant engineering overlap; recruiter response 0.82.
+CAND_0000001,20,0.572401,"Backend Engineer at mindtree with 6.9 years; matches fine-tuning llms, lora, milvus. product/startup context; aligned current title; recruiter response 0.34."
+CAND_0000665,21,0.572370,"Senior Software Engineer at pharmeasy with 6.2 years; matches recommendation systems, embeddings. product/startup context; aligned current title; recruiter response 0.19. Main concern: low engagement or inactivity on platform."
+CAND_0000930,22,0.571827,Software Engineer at mindtree with 9.0 years; matches adjacent AI/search signals. product/startup context; aligned current title; recruiter response 0.37.
+CAND_0000919,23,0.571617,DevOps Engineer at hooli with 9.4 years; matches adjacent AI/search signals. product/startup context; production ML/search experience; recruiter response 0.62.
+CAND_0000611,24,0.569657,Software Engineer at mphasis with 7.1 years; matches weaviate. product/startup context; aligned current title; recruiter response 0.78. Main concern: low engagement or inactivity on platform.
+CAND_0000996,25,0.567926,Senior Data Engineer at razorpay with 3.6 years; matches adjacent AI/search signals. product/startup context; recruiter response 0.67.
+CAND_0000584,26,0.566635,Analytics Engineer at stark industries with 7.3 years; matches semantic search. product/startup context; recruiter response 0.80.
+CAND_0000317,27,0.565178,DevOps Engineer at globex inc with 3.1 years; matches adjacent AI/search signals. production ML/search experience; recruiter response 0.67.
+CAND_0000354,28,0.563801,Analytics Engineer at mindtree with 6.3 years; matches lora. product/startup context; recruiter response 0.45. Main concern: low engagement or inactivity on platform.
+CAND_0000633,29,0.561678,"Software Engineer at infosys with 6.4 years; matches recommendation systems, semantic search. product/startup context; aligned current title; recruiter response 0.64. Main concern: low engagement or inactivity on platform."
+CAND_0000075,30,0.561395,Full Stack Developer at wayne enterprises with 5.2 years; matches adjacent AI/search signals. product/startup context; production ML/search experience; recruiter response 0.68.
+CAND_0000981,31,0.557288,"ML Engineer at wysa with 6.4 years; matches semantic search, pinecone, opensearch. product/startup context; production ML/search experience; recruiter response 0.55. Main concern: low engagement or inactivity on platform."
+CAND_0000277,32,0.555220,QA Engineer at zomato with 2.1 years; matches vector search. product/startup context; production ML/search experience; recruiter response 0.65.
+CAND_0000225,33,0.553530,Analytics Engineer at freshworks with 5.0 years; matches faiss. product/startup context; recruiter response 0.45.
+CAND_0000737,34,0.553527,Frontend Engineer at mphasis with 4.6 years; matches adjacent AI/search signals. profile shows relevant engineering overlap; recruiter response 0.67. Main concern: low engagement or inactivity on platform.
+CAND_0000285,35,0.551285,Frontend Engineer at mphasis with 3.5 years; matches adjacent AI/search signals. production ML/search experience; recruiter response 0.72. Main concern: low engagement or inactivity on platform.
+CAND_0000797,36,0.551120,"Backend Engineer at zomato with 3.5 years; matches opensearch, pinecone. product/startup context; aligned current title; recruiter response 0.74."
+CAND_0000704,37,0.550945,"Data Analyst at stark industries with 3.3 years; matches elasticsearch, semantic search. product/startup context; recruiter response 0.71."
+CAND_0000116,38,0.550815,Full Stack Developer at tech mahindra with 7.3 years; matches lora. production ML/search experience; recruiter response 0.74.
+CAND_0000596,39,0.550045,Cloud Engineer at flipkart with 4.8 years; matches adjacent AI/search signals. product/startup context; production ML/search experience; recruiter response 0.65.
+CAND_0000978,40,0.549298,Software Engineer at acme corp with 4.3 years; matches faiss. product/startup context; aligned current title; recruiter response 0.56.
+CAND_0000635,41,0.547581,Software Engineer at cognizant with 5.6 years; matches adjacent AI/search signals. product/startup context; production ML/search experience; recruiter response 0.38.
+CAND_0000227,42,0.545464,"Data Analyst at stark industries with 7.6 years; matches qdrant, elasticsearch. product/startup context; recruiter response 0.34."
+CAND_0000087,43,0.545207,Full Stack Developer at mindtree with 2.5 years; matches adjacent AI/search signals. profile shows relevant engineering overlap; recruiter response 0.70.
+CAND_0000917,44,0.545172,QA Engineer at cred with 5.8 years; matches embeddings. product/startup context; production ML/search experience; recruiter response 0.56. Main concern: low engagement or inactivity on platform.
+CAND_0000852,45,0.544405,Senior Software Engineer at razorpay with 4.8 years; matches fine-tuning llms. product/startup context; aligned current title; recruiter response 0.63.
+CAND_0000280,46,0.543121,Mobile Developer at flipkart with 8.2 years; matches weaviate. product/startup context; production ML/search experience; recruiter response 0.58.
+CAND_0000249,47,0.542317,"QA Engineer at hcl with 9.1 years; matches recommendation systems, vector search. product/startup context; recruiter response 0.67."
+CAND_0000458,48,0.541490,Software Engineer at accenture with 8.0 years; matches adjacent AI/search signals. product/startup context; production ML/search experience; recruiter response 0.79. Main concern: mostly services-company background.
+CAND_0000980,49,0.540993,"Software Engineer at acme corp with 7.8 years; matches vector search, rag. production ML/search experience; aligned current title; recruiter response 0.76."
+CAND_0000391,50,0.540525,Java Developer at mindtree with 3.6 years; matches opensearch. product/startup context; recruiter response 0.64.
+CAND_0000331,51,0.539474,"DevOps Engineer at pied piper with 5.5 years; matches semantic search, fine-tuning llms. profile shows relevant engineering overlap; recruiter response 0.69. Main concern: low engagement or inactivity on platform."
+CAND_0000184,52,0.539210,Software Engineer at flipkart with 4.9 years; matches adjacent AI/search signals. aligned current title; recruiter response 0.33.
+CAND_0000489,53,0.537954,DevOps Engineer at wayne enterprises with 3.9 years; matches semantic search. product/startup context; recruiter response 0.72.
+CAND_0000993,54,0.537907,Full Stack Developer at zomato with 6.1 years; matches llms. product/startup context; production ML/search experience; recruiter response 0.41. Main concern: low engagement or inactivity on platform.
+CAND_0000965,55,0.533640,Software Engineer at dunder mifflin with 6.2 years; matches adjacent AI/search signals. product/startup context; production ML/search experience; recruiter response 0.33.
+CAND_0000390,56,0.533294,Backend Engineer at byju s with 6.6 years; matches adjacent AI/search signals. product/startup context; aligned current title; recruiter response 0.67. Main concern: low engagement or inactivity on platform.
+CAND_0000578,57,0.533200,Data Engineer at globex inc with 6.9 years; matches fine-tuning llms. product/startup context; recruiter response 0.67.
+CAND_0000014,58,0.532803,"Frontend Engineer at zomato with 8.4 years; matches faiss, opensearch. product/startup context; production ML/search experience; recruiter response 0.80."
+CAND_0000693,59,0.531703,Java Developer at accenture with 6.2 years; matches adjacent AI/search signals. product/startup context; production ML/search experience; recruiter response 0.82. Main concern: mostly services-company background.
+CAND_0000099,60,0.531501,Full Stack Developer at razorpay with 2.6 years; matches adjacent AI/search signals. production ML/search experience; recruiter response 0.81.
+CAND_0000947,61,0.531395,"Analytics Engineer at pharmeasy with 3.8 years; matches weaviate, qlora. product/startup context; recruiter response 0.46."
+CAND_0000681,62,0.530900,Java Developer at cognizant with 7.2 years; matches adjacent AI/search signals. product/startup context; production ML/search experience; recruiter response 0.78. Main concern: mostly services-company background.
+CAND_0000529,63,0.529886,Frontend Engineer at capgemini with 9.3 years; matches fine-tuning llms. product/startup context; production ML/search experience; recruiter response 0.83.
+CAND_0000539,64,0.529111,"Backend Engineer at globex inc with 2.9 years; matches recommendation systems, lora. product/startup context; aligned current title; recruiter response 0.82. Main concern: AI focus appears outside NLP/retrieval."
+CAND_0000082,65,0.526621,"Data Analyst at wipro with 7.4 years; matches pinecone, embeddings, llms. product/startup context; recruiter response 0.82. Main concern: low engagement or inactivity on platform."
+CAND_0000565,66,0.525481,Full Stack Developer at acme corp with 1.8 years; matches adjacent AI/search signals. product/startup context; recruiter response 0.63. Main concern: AI focus appears outside NLP/retrieval.
+CAND_0000333,67,0.524767,Software Engineer at swiggy with 7.4 years; matches adjacent AI/search signals. aligned current title; recruiter response 0.81.
+CAND_0000782,68,0.524419,"Software Engineer at tech mahindra with 4.6 years; matches weaviate, semantic search. production ML/search experience; aligned current title; recruiter response 0.30. Main concern: mostly services-company background."
+CAND_0000547,69,0.523814,Java Developer at flipkart with 4.6 years; matches adjacent AI/search signals. product/startup context; production ML/search experience; recruiter response 0.53. Main concern: low engagement or inactivity on platform.
+CAND_0000903,70,0.521502,DevOps Engineer at mindtree with 8.6 years; matches adjacent AI/search signals. product/startup context; production ML/search experience; recruiter response 0.41. Main concern: low engagement or inactivity on platform.
+CAND_0000048,71,0.521165,Mobile Developer at cred with 9.7 years; matches adjacent AI/search signals. product/startup context; production ML/search experience; recruiter response 0.65.
+CAND_0000343,72,0.520894,"Analytics Engineer at accenture with 6.4 years; matches weaviate, milvus. product/startup context; recruiter response 0.59. Main concern: AI focus appears outside NLP/retrieval."
+CAND_0000666,73,0.520819,"Data Scientist at phonepe with 6.5 years; matches weaviate, lora. product/startup context; ranking evaluation exposure; recruiter response 0.29. Main concern: AI focus appears outside NLP/retrieval."
+CAND_0000951,74,0.520547,Cloud Engineer at globex inc with 7.8 years; matches adjacent AI/search signals. profile shows relevant engineering overlap; recruiter response 0.45.
+CAND_0000620,75,0.520540,Mobile Developer at zomato with 4.3 years; matches adjacent AI/search signals. production ML/search experience; recruiter response 0.73.
+CAND_0000745,76,0.519052,Mobile Developer at wipro with 7.4 years; matches pinecone. product/startup context; production ML/search experience; recruiter response 0.71. Main concern: mostly services-company background.
+CAND_0000627,77,0.515519,Frontend Engineer at stark industries with 7.0 years; matches llms. product/startup context; production ML/search experience; recruiter response 0.27. Main concern: low engagement or inactivity on platform.
+CAND_0000971,78,0.515426,Mobile Developer at hcl with 4.3 years; matches vector search. profile shows relevant engineering overlap; recruiter response 0.65. Main concern: mostly services-company background.
+CAND_0000142,79,0.515394,Mobile Developer at mphasis with 5.1 years; matches opensearch. product/startup context; production ML/search experience; recruiter response 0.39. Main concern: low engagement or inactivity on platform.
+CAND_0000255,80,0.515371,Cloud Engineer at hooli with 8.0 years; matches adjacent AI/search signals. product/startup context; production ML/search experience; recruiter response 0.34. Main concern: low engagement or inactivity on platform.
+CAND_0000185,81,0.514866,Cloud Engineer at zomato with 6.1 years; matches adjacent AI/search signals. product/startup context; recruiter response 0.27. Main concern: low engagement or inactivity on platform.
+CAND_0000051,82,0.514711,Cloud Engineer at hcl with 6.2 years; matches adjacent AI/search signals. product/startup context; recruiter response 0.73. Main concern: mostly services-company background.
+CAND_0000718,83,0.514663,QA Engineer at pied piper with 5.0 years; matches adjacent AI/search signals. profile shows relevant engineering overlap; recruiter response 0.39. Main concern: low engagement or inactivity on platform.
+CAND_0000588,84,0.514610,DevOps Engineer at globex inc with 5.8 years; matches adjacent AI/search signals. profile shows relevant engineering overlap; recruiter response 0.65. Main concern: low engagement or inactivity on platform.
+CAND_0000592,85,0.513155,.NET Developer at zomato with 9.7 years; matches adjacent AI/search signals. product/startup context; production ML/search experience; recruiter response 0.62.
+CAND_0000187,86,0.512634,DevOps Engineer at mphasis with 6.6 years; matches embeddings. product/startup context; production ML/search experience; recruiter response 0.72. Main concern: low engagement or inactivity on platform.
+CAND_0000159,87,0.512337,Java Developer at hooli with 4.4 years; matches adjacent AI/search signals. product/startup context; production ML/search experience; recruiter response 0.55. Main concern: low engagement or inactivity on platform.
+CAND_0000307,88,0.511956,QA Engineer at razorpay with 6.8 years; matches adjacent AI/search signals. product/startup context; production ML/search experience; recruiter response 0.78. Main concern: AI focus appears outside NLP/retrieval.
+CAND_0000442,89,0.511038,Frontend Engineer at hooli with 3.1 years; matches adjacent AI/search signals. product/startup context; production ML/search experience; recruiter response 0.33.
+CAND_0000970,90,0.510962,"Data Engineer at dream11 with 3.0 years; matches semantic search, faiss, lora. profile shows relevant engineering overlap; recruiter response 0.77. Main concern: low engagement or inactivity on platform."
+CAND_0000706,91,0.510605,QA Engineer at razorpay with 3.6 years; matches recommendation systems. product/startup context; production ML/search experience; recruiter response 0.57. Main concern: low engagement or inactivity on platform.
+CAND_0000394,92,0.510509,QA Engineer at mphasis with 6.9 years; matches adjacent AI/search signals. product/startup context; production ML/search experience; recruiter response 0.37. Main concern: low engagement or inactivity on platform.
+CAND_0000545,93,0.510482,Software Engineer at stark industries with 6.1 years; matches adjacent AI/search signals. product/startup context; aligned current title; recruiter response 0.25. Main concern: low engagement or inactivity on platform.
+CAND_0000352,94,0.510030,QA Engineer at globex inc with 4.7 years; matches opensearch. product/startup context; production ML/search experience; recruiter response 0.47. Main concern: low engagement or inactivity on platform.
+CAND_0000112,95,0.509983,"AI Specialist at zomato with 3.8 years; matches recommendation systems, milvus. aligned current title; recruiter response 0.31. Main concern: AI focus appears outside NLP/retrieval."
+CAND_0000899,96,0.509580,Full Stack Developer at infosys with 4.1 years; matches vector search. product/startup context; production ML/search experience; recruiter response 0.83. Main concern: mostly services-company background.
+CAND_0000295,97,0.508093,Frontend Engineer at razorpay with 7.8 years; matches adjacent AI/search signals. product/startup context; production ML/search experience; recruiter response 0.69. Main concern: low engagement or inactivity on platform.
+CAND_0000263,98,0.507994,Software Engineer at razorpay with 5.4 years; matches adjacent AI/search signals. product/startup context; production ML/search experience; recruiter response 0.41. Main concern: low engagement or inactivity on platform.
+CAND_0000760,99,0.507709,Software Engineer at cognizant with 9.9 years; matches milvus. product/startup context; production ML/search experience; recruiter response 0.75. Main concern: low engagement or inactivity on platform.
+CAND_0000068,100,0.507644,Java Developer at hcl with 1.5 years; matches faiss. profile shows relevant engineering overlap; recruiter response 0.55. Main concern: mostly services-company background.
