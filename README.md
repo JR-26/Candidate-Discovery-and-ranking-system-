@@ -27,6 +27,8 @@ Open `http://127.0.0.1:8000`. The page can run a 1000-row smoke test or the full
 
 The ranker streams `candidates.jsonl`, builds normalized candidate text, performs deterministic lexical retrieval, then scores the top pool using semantic match, engineered features, Redrob behavior signals, and soft rules. The rules penalize trap-like profiles such as expert skills with zero duration, future-dated jobs, service-only backgrounds, and keyword-heavy profiles without evidence.
 
+
+
 The final CSV columns are exactly:
 
 ```csv
